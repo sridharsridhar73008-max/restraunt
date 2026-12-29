@@ -147,4 +147,5 @@ Then run the live **two-phone Table 5 acceptance test**:
 5. Pay via Razorpay Test Mode (or **Mark Cash Paid** in Waiter Floor) → confirm Table 5 immediately turns **Paid** on **Live Floor** and **Today's Sales Total** increments.
 6. Tap **Close Tab & Reset Table** → confirm Table 5 returns to **Free** and the old phone session shows **"This Tab Is Closed"**.
 #   r e s t r a u n t  
+ #   r e s t r a u n t  
  
