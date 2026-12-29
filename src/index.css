@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Unified Brand Palette: Blush, Mauve & Espresso (#FCF7FA · #9B6A8E · #C89EC0 · #1A1719) */
+:root {
+  --brand-bg: #fcf7fa;
+  --brand-bg-deep: #f4e8f1;
+  --brand-surface: #ffffff;
+  --brand-card: #ffffff;
+  --brand-accent: #c89ec0;
+  --brand-accent-dark: #9b6a8e;
+  --brand-ink: #1a1719;
+  --brand-cream: #1a1719;
+  --brand-border: #e4cfe0;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #fcf7fa;
+    color: #1a1719;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm bg-[#1A1719] px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-[#3A3137] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-amber {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm bg-[#C89EC0] px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-[#9B6A8E] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm border border-[#DEC2D7] bg-white px-6 py-3 text-sm font-semibold uppercase tracking-wider text-[#1A1719] transition hover:bg-[#F6EBF3] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-leaf-dark {
+    @apply inline-flex min-h-[46px] items-center justify-center gap-2 rounded-tl-[22px] rounded-br-[22px] rounded-tr-none rounded-bl-none bg-[#1A1719] px-7 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-white transition hover:bg-[#3A3137] active:scale-[0.98];
+  }
+
+  .btn-leaf-blush {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-tl-[22px] rounded-br-[22px] rounded-tr-none rounded-bl-none bg-[#C89EC0] px-8 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-sm transition hover:bg-[#9B6A8E] active:scale-[0.98];
+  }
+
+  .card-customer {
+    @apply rounded-2xl border border-[#E4CFE0] bg-white shadow-card;
+  }
+
+  .card-staff {
+    @apply rounded-2xl border border-[#E4CFE0] bg-white text-[#1A1719] shadow-card;
+  }
+
+  .luxe-canvas {
+    background: linear-gradient(180deg, #fcf7fa 0%, #f7edf4 60%, #fcf7fa 100%);
+    color: #1a1719;
+  }
+
+  .luxe-panel {
+    background: #ffffff;
+    border: 1px solid #e4cfe0;
+    color: #1a1719;
+  }
+
+  .luxe-cta {
+    background: #c89ec0;
+    color: #ffffff;
+  }
+
+  .luxe-cta:hover {
+    background: #9b6a8e;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-receipt,
+  #printable-receipt * {
+    visibility: visible;
+  }
+  #printable-receipt {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+    border: none;
+  }
+}
